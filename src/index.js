@@ -1,0 +1,10 @@
+require('./page-modules')
+require('./owl.carousel')
+require('./aosInit')
+require('./scrollHeader')
+require('./intersectionObserver')
+require('./inputFields')
+require('./modals')
+require('./carousel')
+require('./menuMobile')
+import '../styles/sass/style.scss'
