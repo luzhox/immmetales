@@ -1,0 +1,154 @@
+.metrics {
+  &__content {
+    border-radius: 30px;
+    background: linear-gradient(90deg, #1C395A 0%, #1C72D3 100%);
+    display: flex;
+    overflow: hidden;
+
+    @include mobile {
+      flex-flow: wrap;
+    }
+
+    @media only screen and (min-width: ($breakpoint-tablet + 1)) and (max-width: ($breakpoint-desktop - 1)) {
+      flex-flow: wrap;
+    }
+
+    &__title {
+      h3 {
+        color: #FFF;
+        font-family: $button-text;
+        font-size: 40px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+        padding: 80px 24px;
+        max-width: 300px;
+
+        @include mobile {
+          max-width: 100%;
+          font-size: 28px;
+          padding: 32px 24px;
+        }
+
+        @media only screen and (min-width: ($breakpoint-tablet + 1)) and (max-width: ($breakpoint-desktop - 1)) {
+          max-width: 100%;
+          font-size: 28px;
+          padding: 32px 24px;
+        }
+      }
+    }
+
+    &__item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+      justify-content: center;
+
+      @include tablet {
+        width: calc(33.3%);
+      }
+
+      @media only screen and (min-width: ($breakpoint-tablet + 1)) and (max-width: ($breakpoint-desktop - 1)) {
+        width: 100%;
+      }
+
+      &__number {
+        color: #FFF;
+        font-family: $button-text;
+        color: #B0D5FF;
+        font-size: 80.913px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+        letter-spacing: -1.839px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        span {
+          color: #B0D5FF;
+          font-family: $button-text;
+          font-size: 32px;
+          font-style: normal;
+          font-weight: 700;
+          line-height: normal;
+          letter-spacing: -0.919px;
+          align-self: flex-end;
+          position: relative;
+          top: -12px;
+        }
+
+        div {
+          color: #B0D5FF;
+          font-family: $button-text;
+          font-size: 80px;
+          font-style: normal;
+          font-weight: 700;
+          line-height: normal;
+          letter-spacing: -1.839px;
+        }
+      }
+
+      .text {
+        height: 250px;
+        background: #0E1923;
+        width: 100%;
+        padding: 24px;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        p {
+          color: white;
+          font-family: $primary-text;
+          font-size: 18px;
+          font-style: normal;
+          font-weight: 300;
+          line-height: normal;
+          letter-spacing: -0.32px;
+        }
+      }
+
+      &__img {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+
+        @include mobile {
+          display: none;
+        }
+
+        @media only screen and (min-width: ($breakpoint-tablet + 1)) and (max-width: ($breakpoint-desktop - 1)) {
+          display: none;
+        }
+
+        img {
+          width: 100%;
+          height: 100%;
+          display: block;
+          object-fit: cover;
+        }
+      }
+    }
+
+    &__items {
+
+
+      display: flex;
+      flex-flow: row;
+
+      @include mobile {
+        flex-flow: wrap;
+      }
+
+      @media only screen and (min-width: ($breakpoint-tablet + 1)) and (max-width: ($breakpoint-desktop - 1)) {
+        flex-flow: wrap;
+      }
+
+
+    }
+  }
+}

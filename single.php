@@ -1,4 +1,6 @@
 <?php get_header(); ?>
+<?php include('menu.php')?>
+
 	<div id="articulo" >
 		<?php while(have_posts() ): the_post(); ?>
 			<?php global $post;
@@ -20,8 +22,9 @@
 								'orderby'=> 'date',
 								'order'=>'DESC'); ?>
 						<?php $family = new WP_Query($args);?>
-									<?php $url = wp_get_attachment_url( get_post_thumbnail_id($post->ID) );?>
 							<?php while($family->have_posts()): $family->the_post();?>
+							<?php $url = wp_get_attachment_url( get_post_thumbnail_id($post->ID) );?>
+
 							<div class="noticia" data-aos="fade-up" data-aos-offset="100">
 								<div class="texto-noticia">
 									<p><?php excerpt('10');?></p>

@@ -1,0 +1,95 @@
+.new-home {
+  &__title {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 32px;
+
+    h2 {
+      text-align: center;
+      font-family: $button-text;
+      font-size: 44px;
+      font-weight: 800;
+      background: linear-gradient(90deg, #1C395A 0%, #1C72D3 100%);
+      background-clip: text;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+
+      @include mobile {
+        font-size: 32px;
+      }
+    }
+  }
+
+  &__content {
+    display: flex;
+    flex-flow: wrap;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+
+    .new-home__item {
+      width: 100%;
+      max-width: 360px;
+      margin-bottom: 32px;
+      overflow: hidden;
+      margin-bottom: 24px;
+
+      @include tablet {
+        margin-right: 16px;
+      }
+
+      &__category {
+        position: relative;
+        top: -32px;
+        color: #FFF;
+        font-family: $button-text;
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+        display: inline-block;
+        padding: 4px 16px;
+        border-radius: 30px;
+        background: linear-gradient(90deg, #1C395A 0%, #1C72D3 100%);
+      }
+
+      &__title {
+        background: linear-gradient(180deg, #70B3FF -83.04%, rgba(112, 179, 255, 0.10) 81.2%);
+        padding: 32px 40px;
+
+        h3 {
+          font-family: $button-text;
+          font-size: 24px;
+          font-style: normal;
+          font-weight: 700;
+          line-height: normal;
+          background: linear-gradient(90deg, #1C395A 0%, #1C72D3 100%);
+          background-clip: text;
+          -webkit-background-clip: text;
+          -webkit-text-fill-color: transparent;
+
+          @include mobile {
+            font-size: 20px;
+          }
+        }
+      }
+
+      &__image {
+        width: 100%;
+        position: relative;
+        top: 10px;
+
+        img {
+          width: 100%;
+          height: auto;
+          object-fit: cover;
+          display: block;
+        }
+
+
+      }
+
+
+    }
+  }
+}

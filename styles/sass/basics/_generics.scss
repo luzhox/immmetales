@@ -15,6 +15,8 @@
     font-family: $primary-text;
     font-weight: 400;
     outline: 0px;
+    text-rendering: geometricPrecision;
+    scroll-behavior: smooth;
 }
 
 
@@ -79,7 +81,15 @@ input[type="number"] {
     }
 }
 
+#page {
+    width: 100%;
+    overflow-x: hidden;
+}
+
 .container {
+    padding-top: 32px;
+    padding-bottom: 32px;
+
     @include tablet {
         padding-top: 32px;
         padding-bottom: 32px;
@@ -88,5 +98,49 @@ input[type="number"] {
     @include desktop {
         padding-top: 64px;
         padding-bottom: 64px;
+    }
+}
+
+.whatsapp-float {
+    position: fixed;
+    right: 16px;
+    bottom: 20px;
+    z-index: 9999;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    &__label {
+        background: #f5f6f8;
+        color: #3f4653;
+        border-radius: 6px;
+        padding: 10px 16px;
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 1.2;
+        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+        white-space: nowrap;
+    }
+
+    &__icon {
+        width: 64px;
+        height: 64px;
+        border-radius: 50%;
+        background: #25d366;
+        color: #fff;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 6px 14px rgba(0, 0, 0, 0.28);
+        transition: transform 0.2s ease;
+
+        svg {
+            width: 34px;
+            height: 34px;
+        }
+    }
+
+    &:hover .whatsapp-float__icon {
+        transform: scale(1.06);
     }
 }

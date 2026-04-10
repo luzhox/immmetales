@@ -4,7 +4,7 @@ const CssMinimizerPlugin = require('css-minimizer-webpack-plugin')
 const { CleanWebpackPlugin } = require('clean-webpack-plugin')
 const TerserPlugin = require('terser-webpack-plugin')
 const BrowserSyncPlugin = require('browser-sync-webpack-plugin')
-const nameProject = 'template-wp'
+const nameProject = 'immmetales'
 const JS_DIR = path.resolve(__dirname, 'src')
 const BUILD_DIR = path.resolve(__dirname, 'build')
 

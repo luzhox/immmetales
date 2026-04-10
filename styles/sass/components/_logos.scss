@@ -1,0 +1,79 @@
+// Logos - Carrusel infinito con autoplay (marquesina CSS)
+// Safari/WebKit: overflow:hidden + transform en el hijo puede recortar mal la capa animada;
+// translateZ(0) en el contenedor fuerza un contexto de apilamiento coherente con el clip.
+.logos {
+  overflow: hidden;
+  min-width: 0;
+  padding: 1.5rem 0;
+  background: var(--logos-bg, #ffffff);
+  border-top: 1px solid #e0e0e0;
+  transform: translateZ(0);
+  -webkit-transform: translateZ(0);
+
+  &__carousel-infinite {
+    overflow: hidden;
+    width: 100%;
+    position: relative;
+    transform: translateZ(0);
+    -webkit-transform: translateZ(0);
+  }
+
+  &__track {
+    // --logos-marquee-end la define logosMarquee.js (ancho exacto de la 1.ª lista en px)
+    display: flex;
+    width: max-content;
+    animation: logos-scroll 17s linear infinite;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+  }
+
+  &__list {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem 4rem;
+    flex: 0 0 auto;
+    padding: 0 2rem;
+  }
+
+  &__item {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    img {
+      max-height: 3rem;
+      width: auto;
+      object-fit: contain;
+      filter: grayscale(100%);
+      opacity: 0.7;
+      transition: filter 0.2s, opacity 0.2s;
+
+      @media (min-width: 768px) {
+        max-height: 5rem;
+      }
+    }
+
+    &:hover img {
+      filter: grayscale(0%);
+      opacity: 1;
+    }
+  }
+}
+
+@keyframes logos-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+
+  100% {
+    transform: translate3d(var(--logos-marquee-end, -50%), 0, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logos__track {
+    animation: none;
+    transform: none;
+  }
+}

@@ -1,23 +1,36 @@
 $ = jQuery.noConflict()
 
+var MENU_DESKTOP_BREAKPOINT = 1239
+
+function isMobileMenu () {
+  return window.innerWidth <= MENU_DESKTOP_BREAKPOINT
+}
+
 $(document).ready(function () {
-  $('.site-header-sandwich').click(function () {
-    if ($('.site-header-sandwich').hasClass('active') && !$('.site-header').hasClass('actived')) {
-      const brandtwo = $('#brand').data('brand')
-      $('#brand').attr('src', brandtwo)
-      console.log('aca1')
-    } else if ($('.site-header').hasClass('actived')) {
-      $('#masthead').toggleClass('active')
-      const brand = ' /wp-content/uploads/2021/06/logo-color.png'
-      $('#brand').attr('src', brand)
-      console.log('aca2')
-    } else {
-      console.log('aca3')
-      const brand = $('#brand').data('brand')
-      $('#brand').attr('src', brand)
-    }
-    $('#masthead').toggleClass('active')
+  // Hamburger: abrir/cerrar menú y alternar logo
+  $('.site-header-sandwich').on('click', function () {
+    var $masthead = $('#masthead')
+    var $brand = $('#brand')
+    var isOpening = !$masthead.hasClass('active')
+
+    $masthead.toggleClass('active')
     $('.site-header-sandwich').toggleClass('active')
     $('.site-header-nav').toggleClass('active')
+
+    if (isOpening) {
+      $('.site-header').addClass('actived')
+      $brand.attr('src', $brand.data('brandtwo'))
+      $('#site-navegation').find('.submenu-open').removeClass('submenu-open')
+    } else {
+      $('.site-header').removeClass('actived')
+      $brand.attr('src', $brand.data('brand'))
+    }
+  })
+
+  // Mobile: tap en ítem con hijos abre/cierra submenú (2 niveles)
+  $(document).on('click', '#site-navegation .menu-item-has-children > a', function (e) {
+    if (!isMobileMenu() || !$('.site-header-nav').hasClass('active')) return
+    e.preventDefault()
+    $(this).parent('li').toggleClass('submenu-open')
   })
 })

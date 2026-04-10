@@ -27,9 +27,9 @@ $(document).ready(function () {
 
   function handleIntersect(entries, observer) {
     entries.forEach(function (entry) {
-      if (entry.target === document.querySelector('.about-us__counters') && entry.intersectionRatio >= 0.5 && !localStorage.getItem('viewNumbers')) {
+      if (entry.target === document.querySelector('.metrics') && entry.intersectionRatio >= 0.5 && !localStorage.getItem('viewNumbers')) {
         localStorage.setItem('viewNumbers', true)
-        $('.about-us__count__animated').each(function () {
+        $('.metrics__content__item__number__animation').each(function () {
           $(this)
             .prop('Counter', 0)
             .animate(
@@ -60,9 +60,8 @@ $(document).ready(function () {
   if (document.getElementById('valuesBrand')) {
     createObserver(document.getElementById('valuesBrand'))
   }
-  if (document.getElementsByClassName('about-us__counters')[0]) {
+  if (document.getElementsByClassName('metrics')[0]) {
     createObserver(document.getElementById('valuesBrand'))
-    createObserver(document.getElementsByClassName('about-us__counters')[0])
+    createObserver(document.getElementsByClassName('metrics')[0])
   }
 })
-

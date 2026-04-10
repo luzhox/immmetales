@@ -1,0 +1,254 @@
+.process {
+
+  @media only screen and (min-width: ($breakpoint-tablet + 1)) and (max-width: ($breakpoint-desktop - 1)) {
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+
+  @include mobile {
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+
+  &__title {
+    text-align: center;
+    max-width: 1050px;
+    margin-right: auto;
+    margin-left: auto;
+
+    h2 {
+      background: linear-gradient(90deg, #1C395A 0%, #1C72D3 100%);
+      background-clip: text;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-align: center;
+      font-family: $button-text;
+      font-size: 44px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: normal;
+
+      @include mobile {
+        font-size: 28px;
+        text-align: left;
+        padding-left: 24px;
+      }
+
+      @media only screen and (min-width: ($breakpoint-tablet + 1)) and (max-width: ($breakpoint-desktop - 1)) {
+        font-size: 28px;
+        text-align: left;
+        padding-left: 24px;
+      }
+    }
+  }
+
+  &__stepper {
+    width: 100%;
+    min-width: 204px;
+
+    @include mobile {
+      margin-left: 24px;
+      scroll-snap-align: center;
+    }
+
+    @include tablet {
+      width: 25%;
+    }
+
+    @media only screen and (min-width: ($breakpoint-tablet + 1)) and (max-width: ($breakpoint-desktop - 1)) {
+      width: 100%;
+      min-width: 280px;
+      margin-left: 24px;
+      scroll-snap-align: center;
+    }
+
+    &__content {
+      height: 448px;
+      width: 100%;
+      position: relative;
+      display: flex;
+      flex-flow: column;
+      justify-content: flex-start;
+      padding-top: 64px;
+      align-items: center;
+
+
+      @include mobile {
+        height: 300px;
+
+      }
+
+      @media only screen and (min-width: ($breakpoint-tablet + 1)) and (max-width: ($breakpoint-desktop - 1)) {
+        height: 300px;
+      }
+    }
+
+    &__title {
+      padding: 32px;
+      padding-top: 0px;
+      padding-bottom: 0px;
+      text-align: center;
+      display: flex;
+      flex-flow: column;
+      justify-content: flex-start;
+      align-items: flex-start;
+
+      a {
+        margin-top: 16px;
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 1;
+
+        @include mobile {
+          margin-top: 8px;
+          font-size: 14px;
+          padding: 8px 16px;
+        }
+      }
+
+      p {
+        font-size: 16px;
+        line-height: 160%;
+        letter-spacing: 0.006em;
+        color: white;
+        text-align: center;
+        letter-spacing: 0.6px;
+        font-family: $primary-text;
+        margin-bottom: 0px;
+        min-height: 100px;
+      }
+
+      h3 {
+        color: #FFF;
+        text-align: center;
+        font-family: $button-text;
+        font-size: 18px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+        padding: 16px;
+        padding-top: 0px;
+
+        @include tablet {
+          font-size: 24px;
+        }
+
+        @media only screen and (min-width: ($breakpoint-tablet + 1)) and (max-width: ($breakpoint-desktop - 1)) {
+          font-size: 18px;
+        }
+      }
+    }
+
+    &__number {
+      width: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #FFF;
+      text-align: center;
+      font-family: $primary-text;
+      font-size: 84px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: normal;
+      margin-left: auto;
+      margin-right: auto;
+      background: transparent;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      stroke: 2px #FFF;
+      -webkit-text-stroke: 2px #FFF;
+
+
+
+
+
+      @include tablet {
+        width: 110px;
+        font-size: 144px;
+      }
+
+      @media only screen and (min-width: ($breakpoint-tablet + 1)) and (max-width: ($breakpoint-desktop - 1)) {
+        width: 60px;
+        font-size: 84px;
+      }
+    }
+
+    &__image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: -1;
+
+      &::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        opacity: 0.4;
+        background: linear-gradient(90deg, #1C395A 0%, #000000 100%);
+      }
+
+
+
+      @include mobile {
+        border-radius: 16px;
+        object-fit: contain;
+        overflow: hidden;
+      }
+
+      @media only screen and (min-width: ($breakpoint-tablet + 1)) and (max-width: ($breakpoint-desktop - 1)) {
+        border-radius: 16px;
+        object-fit: contain;
+        overflow: hidden;
+      }
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+
+      }
+    }
+
+    &:hover {
+      .process__stepper__image {
+        img {}
+      }
+    }
+  }
+
+  &__steppers {
+    display: flex;
+    flex-flow: row;
+    margin-top: 48px;
+
+    @include mobile {
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-snap-align: start;
+      scroll-snap-stop: always;
+      scroll-snap-align: start;
+      padding-right: 24px;
+    }
+
+    @media only screen and (min-width: ($breakpoint-tablet + 1)) and (max-width: ($breakpoint-desktop - 1)) {
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-snap-align: start;
+      scroll-snap-stop: always;
+      scroll-snap-align: start;
+      padding-right: 24px;
+    }
+
+  }
+}

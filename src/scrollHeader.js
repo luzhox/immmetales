@@ -22,8 +22,7 @@ $(document).ready(function () {
       const brand = $('#brand').data('brand')
       if ($('#masthead').hasClass('proyect')) return $('#masthead').removeClass('actived')
       $('#brand').attr('src', $('#brand').data('brandtwo'))
-      $('#masthead').removeClass('actived'), $('#brand').attr('src', brand)
+      ;($('#masthead').removeClass('actived'), $('#brand').attr('src', brand))
     }
   })
 })
-

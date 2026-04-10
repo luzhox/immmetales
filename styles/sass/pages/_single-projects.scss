@@ -1,0 +1,336 @@
+.single-projects {
+  &__cta-bridge {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    background: transparent;
+    position: relative;
+    z-index: 4;
+    margin-top: -32px;
+    margin-bottom: 18px;
+
+    #btnFormCut {
+      width: auto;
+      min-width: 180px;
+      border-radius: 12px;
+      height: 44px;
+      font-size: 24px;
+      padding: 32px 48px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      -webkit-animation: pulsate-fwd 1s ease-in-out infinite both;
+      animation: pulsate-fwd 1s ease-in-out infinite both;
+
+      @include tablet {
+        font-size: 24px;
+      }
+
+      @include mobile {
+        min-width: 170px;
+        height: 42px;
+        font-size: 16px;
+      }
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding-top: 0;
+      padding-bottom: 0;
+
+
+    }
+  }
+
+  &__header {
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+    max-height: 360px;
+    width: 100%;
+
+    .textos {
+      width: 100%;
+      text-align: center;
+    }
+
+    .container {
+      height: 100%;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      flex-flow: column;
+      width: 100%;
+
+      .single-projects__cta {
+        margin-top: 24px;
+        margin-left: auto;
+        margin-right: auto;
+        display: flex;
+      }
+
+      h1 {
+        color: white;
+        color: #FFF;
+        font-family: "DM Sans";
+        font-size: 32px;
+        font-style: normal;
+        font-weight: 900;
+        line-height: normal;
+        letter-spacing: -0.6px;
+
+        @include tablet {
+          font-size: 52px;
+        }
+      }
+
+      p {
+        color: #FFF;
+        font-family: "DM Sans";
+        font-size: 20px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        letter-spacing: -0.6px;
+
+        strong {
+          font-weight: 700;
+        }
+      }
+    }
+
+    &__image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: -1;
+      background: rgb(17, 15, 31);
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        opacity: 0.5;
+      }
+    }
+  }
+
+  &__desafio {
+    background: #F4FAFF;
+    display: block;
+
+    .container {
+      width: 100%;
+    }
+
+    &__image {
+      img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+        display: block;
+      }
+
+      display: block;
+      width: 100%;
+      margin-top: 24px;
+    }
+
+    &__text {
+      max-width: none;
+
+      h3 {
+        font-family: "DM Sans";
+        font-size: 32px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+        letter-spacing: -1.839px;
+        background: linear-gradient(90deg, #70B3FF 0%, #09151F 100%);
+        background-clip: text;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        margin-bottom: 24px;
+
+        @include desktop {
+          font-size: 52px;
+        }
+      }
+
+      p {
+        color: #1C1B3C;
+        text-align: justify;
+        font-size: 18px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+
+        @include desktop {
+          font-size: 24px;
+        }
+
+        strong {
+          font-weight: 700;
+        }
+      }
+    }
+
+    @include desktop {
+      display: flex;
+      flex-flow: wrap;
+      justify-content: space-between;
+      align-items: center;
+
+      .container {
+        width: 50%;
+        padding-left: 120px;
+      }
+
+      &__image {
+        width: 50%;
+        margin-top: 0;
+
+        img {
+          height: 100%;
+          object-fit: cover;
+        }
+      }
+
+      &__text {
+        max-width: 640px;
+      }
+    }
+  }
+
+  &__solution {
+    h3 {
+      font-family: "DM Sans";
+      font-size: 32px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: normal;
+      letter-spacing: -1.839px;
+      background: linear-gradient(90deg, #70B3FF 0%, #09151F 100%);
+      background-clip: text;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 24px;
+
+      @include tablet {
+        font-size: 52px;
+      }
+    }
+
+    p {
+      color: #1C1B3C;
+      text-align: justify;
+      font-size: 18px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: normal;
+
+      @include tablet {
+        font-size: 24px;
+
+      }
+
+      strong {
+        font-weight: 700;
+      }
+    }
+
+    img {
+      width: 100%;
+      height: auto;
+      margin-top: 24px;
+    }
+  }
+
+  &__result {
+    background: linear-gradient(90deg, #121920 0%, #124782 100%);
+
+    h3 {
+      font-size: 32px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: normal;
+      letter-spacing: -1.839px;
+      margin-bottom: 24px;
+      color: white;
+
+      @include tablet {
+        font-size: 52px;
+      }
+    }
+
+    p {
+      color: white;
+      text-align: justify;
+      font-size: 18px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: normal;
+
+      @include tablet {
+        font-size: 24px;
+
+      }
+
+      strong {
+        font-weight: 700;
+      }
+    }
+  }
+
+}
+
+/* ----------------------------------------------
+ * Generated by Animista on 2026-3-11 15:7:38
+ * Licensed under FreeBSD License.
+ * See http://animista.net/license for more info.
+ * w: http://animista.net, t: @cssanimista
+ * ---------------------------------------------- */
+
+/**
+ * ----------------------------------------
+ * animation pulsate-fwd
+ * ----------------------------------------
+ */
+@-webkit-keyframes pulsate-fwd {
+  0% {
+    -webkit-transform: scale(1);
+    transform: scale(1);
+  }
+
+  50% {
+    -webkit-transform: scale(1.1);
+    transform: scale(1.1);
+  }
+
+  100% {
+    -webkit-transform: scale(1);
+    transform: scale(1);
+  }
+}
+
+@keyframes pulsate-fwd {
+  0% {
+    -webkit-transform: scale(1);
+    transform: scale(1);
+  }
+
+  50% {
+    -webkit-transform: scale(1.1);
+    transform: scale(1.1);
+  }
+
+  100% {
+    -webkit-transform: scale(1);
+    transform: scale(1);
+  }
+}

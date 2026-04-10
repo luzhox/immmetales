@@ -7,4 +7,5 @@ require('inc/formats.php');
 require('inc/libraries.php');
 require('lib/helpers.php');
 require('inc/etc.php');
+require('inc/leads.php');
 ?>

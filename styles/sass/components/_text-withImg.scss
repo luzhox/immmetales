@@ -1,0 +1,131 @@
+.text-withImg {
+  display: flex;
+  flex-flow: wrap;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  top: -10vh;
+
+  @media only screen and (min-width: ($breakpoint-tablet + 1)) and (max-width: ($breakpoint-desktop - 1)) {
+    top: 0;
+  }
+
+  @include mobile {
+    top: 0;
+  }
+
+  background: rgba(112, 179, 255, 0.10);
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: -10.5vh;
+    left: 0;
+    width: 100%;
+    height: 10.5vh;
+    background: rgba(112, 179, 255, 0.10);
+  }
+
+  @media only screen and (min-width: ($breakpoint-tablet + 1)) and (max-width: ($breakpoint-desktop - 1)) {
+    &::before {
+      display: none;
+    }
+  }
+
+  .container {
+    @include mobile {
+      padding-top: 48px;
+      padding-bottom: 48px;
+    }
+  }
+
+  .text-withImg__text {
+    width: 50%;
+
+    @include tablet {
+      padding-left: 48px;
+    }
+
+    @include mobile {
+      width: 100%;
+    }
+
+    @media only screen and (min-width: ($breakpoint-tablet + 1)) and (max-width: ($breakpoint-desktop - 1)) {
+      width: 100%;
+      padding-left: 0;
+    }
+
+    .btn__primary {
+      border-radius: 12px;
+      background: linear-gradient(90deg, #1C395A 0%, #1C72D3 100%);
+    }
+
+    h3 {
+      color: #1C497C;
+      font-family: $button-text;
+      font-size: 44px;
+      font-style: normal;
+      font-weight: 800;
+      line-height: normal;
+      margin-bottom: 32px;
+      max-width: 600px;
+
+      @include mobile {
+        font-size: 32px;
+      }
+
+      &::after {
+        content: '';
+        width: 100%;
+        max-width: 400px;
+        height: 4px;
+        display: block;
+        border-radius: 30px;
+        margin-top: 16px;
+        background: linear-gradient(90deg, #1C395A 0%, #1C72D3 100%);
+      }
+    }
+
+    p {
+      color: #283E53;
+      font-family: $button-text;
+      font-size: 18px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 130%;
+      margin-bottom: 16px;
+
+      strong {
+        font-weight: 600;
+      }
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+
+      /* 23.4px */
+    }
+  }
+
+  .text-withImg__image {
+    width: 50%;
+    z-index: -1;
+    position: relative;
+    display: none;
+
+    @include mobile {
+      display: none;
+    }
+
+    @include desktop {
+      display: block;
+    }
+
+    img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+      display: block;
+    }
+  }
+}

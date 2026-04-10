@@ -2,18 +2,31 @@
     background-color: white;
     color: $gray;
     border-top: 1px solid rgb(226, 228, 233);
+
+    p {
+        font-size: 16px;
+        line-height: 160%;
+        color: $gray;
+        text-align: left;
+        font-family: $primary-text;
+        margin-bottom: 0px;
+    }
+
     &__brand {
         max-width: 200px;
         margin-bottom: 40px;
+
         @include tablet {
             width: col(7, 37);
             margin-right: col(3, 37);
             margin-bottom: 0px;
         }
+
         img {
             width: 100%;
             height: auto;
         }
+
         p {
             font-size: 16px;
             line-height: 160%;
@@ -21,19 +34,24 @@
             margin-top: 12px;
         }
     }
+
     &__links {
         width: 100%;
+
         @include tablet {
-            width: col(7, 37);
-            margin-right: col(3, 37);
+            width: col(10, 37);
+            margin-right: col(1, 37);
         }
+
         p {
             margin-bottom: 24px;
         }
+
         ul {
             li {
                 list-style: none;
                 margin-bottom: 16px;
+
                 a {
                     font-weight: 300;
                     font-size: 16px;
@@ -45,23 +63,29 @@
             }
         }
     }
+
     &__socials {
         ul {
             display: flex;
             flex-flow: wrap;
+
             li {
                 list-style: none;
                 display: inline-block;
+
                 a {
                     &[href*='facebook.com'] {
-                        width: 32px;
-                        height: 32px;
+                        width: 40px;
+                        height: 40px;
                         display: flex;
                         flex-flow: wrap;
                         align-items: center;
                         justify-content: center;
-                        background-color: $primary;
+                        border: 1px solid #1A2033;
                         margin-right: 8px;
+                        border-radius: 50%;
+                        margin-top: 12px;
+
                         &::before {
                             content: '';
                             width: 20px;
@@ -70,15 +94,19 @@
                             background-size: cover;
                         }
                     }
+
                     &[href*='twitter.com'] {
-                        width: 32px;
-                        height: 32px;
+                        width: 40px;
+                        height: 40px;
                         display: flex;
                         flex-flow: wrap;
                         align-items: center;
                         justify-content: center;
-                        background-color: $primary;
+                        border: 1px solid #1A2033;
                         margin-right: 8px;
+                        border-radius: 50%;
+                        margin-top: 12px;
+
                         &::before {
                             content: '';
                             width: 20px;
@@ -87,15 +115,19 @@
                             background-size: cover;
                         }
                     }
+
                     &[href*='instagram.com'] {
-                        width: 32px;
-                        height: 32px;
+                        width: 40px;
+                        height: 40px;
                         display: flex;
                         flex-flow: wrap;
                         align-items: center;
                         justify-content: center;
-                        background-color: $primary;
+                        border: 1px solid #1A2033;
                         margin-right: 8px;
+                        border-radius: 50%;
+                        margin-top: 12px;
+
                         &::before {
                             content: '';
                             width: 20px;
@@ -104,15 +136,19 @@
                             background-size: cover;
                         }
                     }
+
                     &[href*='tiktok.com'] {
-                        width: 32px;
-                        height: 32px;
+                        width: 40px;
+                        height: 40px;
                         display: flex;
                         flex-flow: wrap;
                         align-items: center;
                         justify-content: center;
-                        background-color: $primary;
+                        border: 1px solid #1A2033;
                         margin-right: 8px;
+                        border-radius: 50%;
+                        margin-top: 12px;
+
                         &::before {
                             content: '';
                             width: 20px;
@@ -121,6 +157,7 @@
                             background-size: cover;
                         }
                     }
+
                     &[href*='pinterest.es'] {
                         width: 32px;
                         height: 32px;
@@ -130,6 +167,7 @@
                         justify-content: center;
                         background-color: $primary;
                         margin-right: 8px;
+
                         &::before {
                             content: '';
                             width: 20px;
@@ -138,16 +176,19 @@
                             background-size: cover;
                         }
                     }
+
                     &[href*='youtube.com'] {
-                        width: 32px;
-                        height: 32px;
+                        width: 40px;
+                        height: 40px;
                         display: flex;
                         flex-flow: wrap;
                         align-items: center;
                         justify-content: center;
-                        background-color: $primary;
+                        border: 1px solid #1A2033;
                         margin-right: 8px;
-                        margin-bottom: 8px;
+                        border-radius: 50%;
+                        margin-top: 12px;
+
                         &::before {
                             content: '';
                             width: 20px;
@@ -156,15 +197,19 @@
                             background-size: cover;
                         }
                     }
+
                     &[href*='linkedin.com'] {
-                        width: 32px;
-                        height: 32px;
+                        width: 40px;
+                        height: 40px;
                         display: flex;
                         flex-flow: wrap;
                         align-items: center;
                         justify-content: center;
-                        background-color: $primary;
+                        border: 1px solid #1A2033;
                         margin-right: 8px;
+                        border-radius: 50%;
+                        margin-top: 12px;
+
                         &::before {
                             content: '';
                             width: 20px;
@@ -173,6 +218,7 @@
                             background-size: cover;
                         }
                     }
+
                     .sr-text {
                         display: none;
                     }
@@ -180,13 +226,16 @@
             }
         }
     }
+
     &__social {
         margin-bottom: 40px;
+
         .group {
             display: flex;
             flex-flow: wrap;
             width: 100%;
         }
+
         &__icon {
             width: 32px;
             height: 32px;
@@ -196,47 +245,58 @@
             justify-content: center;
             background-color: $primary;
             margin-right: 8px;
+
             svg {
                 path {
                     fill: $gray;
                 }
             }
+
             &:last-child {
                 margin-right: 0px;
             }
         }
+
         @include tablet {
-            width: col(7, 37);
+            width: col(4, 37);
             margin-bottom: 0px;
-            margin-right: col(3, 37);
+            margin-right: col(5, 37);
         }
+
         .number {
             font-weight: 300;
             font-size: 32px;
             line-height: 140%;
             color: $gray;
+
             @include tablet {
                 font-size: 22px;
             }
-         svg{
-             path{
-                 fill:$primary;
-             }
-         }
+
+            svg {
+                path {
+                    fill: $primary;
+                }
+            }
         }
+
         .title {
             margin-bottom: 16px;
         }
+
         .call {
             margin-top: 40px;
         }
     }
+
     &__address {
         margin-bottom: 40px;
+
         @include tablet {
             width: col(7, 37);
             margin-bottom: 0px;
         }
+
         h3 {
             font-weight: 600;
             font-size: 18px;
@@ -245,10 +305,12 @@
             text-align: left;
             margin-bottom: 16px;
             color: $gray;
+
             @include tablet {
                 margin-bottom: 24px;
             }
         }
+
         .textwidget {
             p {
                 font-weight: 300;
@@ -263,10 +325,12 @@
             }
         }
     }
+
     .container {
         display: flex;
         flex-flow: wrap;
         padding-top: 52px;
+
         .title {
             font-weight: 600;
             font-size: 18px;
@@ -276,9 +340,34 @@
             margin-bottom: 16px;
             font-family: $primary-text;
             letter-spacing: 0.5px;
+
             @include tablet {
                 margin-bottom: 24px;
             }
+        }
+    }
+
+    // En tablet usar el mismo layout de mobile (bloques apilados).
+    @media only screen and (min-width: ($breakpoint-tablet + 1)) and (max-width: ($breakpoint-desktop - 1)) {
+        .container {
+            display: block;
+        }
+
+        &__brand,
+        &__links,
+        &__social,
+        &__address {
+            width: 100%;
+            margin-right: 0;
+            margin-bottom: 40px;
+        }
+
+        &__brand {
+            max-width: 200px;
+        }
+
+        &__social .number {
+            font-size: 32px;
         }
     }
 }

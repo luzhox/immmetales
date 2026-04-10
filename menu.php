@@ -13,7 +13,13 @@
 				</div>
 				<div class="site-header-nav">
 					<nav id="site-navegation" class="main-navegation" role="navegation">
-						<?php wp_nav_menu(array('theme_location'=>'menu_principal')); ?>
+						<?php
+						wp_nav_menu(array(
+							'theme_location' => 'menu_principal',
+							'depth'          => 3,
+							'menu_class'     => 'nav-menu',
+						));
+						?>
 					</nav>
 				</div>
 			</div>

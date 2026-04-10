@@ -2,21 +2,35 @@
     padding: 16px 48px;
     display: inline-block;
     font-size: 18px;
-    @include border-radius(8px);
+    @include border-radius(12px);
     @include transition(.3s);
+    font-family: $button-text;
 
     &__primary {
         @extend .btn;
-        background-color: $primary;
+        background: linear-gradient(90deg, #70B3FF 0%, #1C72D3 100%);
         color: $color-primary-text-button;
         font-size: 18px;
         line-height: 156%;
-        text-transform: uppercase;
-        font-weight: 800;
+        font-weight: 700;
         letter-spacing: 0.6px;
+        vertical-align: middle;
+        display: flex;
+        max-width: max-content;
+        align-items: center;
+        justify-content: center;
+        transition: all .4s ease-in-out;
+
+        @include mobile {
+            width: 100%;
+        }
+
+        svg {
+            margin-left: 8px;
+        }
 
         &:hover {
-            background: $primary-hover;
+            background: linear-gradient(70deg, #83b8f4 0%, #0f4b8f 100%);
         }
 
         &--border {

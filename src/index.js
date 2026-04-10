@@ -7,4 +7,5 @@ require('./inputFields')
 require('./modals')
 require('./carousel')
 require('./menuMobile')
+require('./logosMarquee')
 import '../styles/sass/style.scss'
